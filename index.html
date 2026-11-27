@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academia de Fútbol Elite FC</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <span class="ball-icon">⚽</span>
+      <span class="brand-name">Elite<strong>FC</strong></span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#inicio"     class="nav-link active">Inicio</a>
+      <a href="#entrenadores" class="nav-link">Entrenadores</a>
+      <a href="#inscripcion"  class="nav-link">Inscripción</a>
+      <a href="#mensualidades" class="nav-link">Mensualidades</a>
+      <a href="#camisetas"    class="nav-link">Camisetas</a>
+      <a href="#jugadores"    class="nav-link">Jugadores</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO / INICIO ===== -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-badge">🏆 Academia Oficial</span>
+      <h1 class="hero-title">Elite<span class="accent">FC</span></h1>
+      <p class="hero-subtitle">Academia de Fútbol Profesional</p>
+      <p class="hero-desc">
+        Formamos a los campeones del mañana con disciplina, pasión y metodología de alto rendimiento.
+        Nuestro objetivo es desarrollar el potencial de cada jugador con entrenadores certificados y programas personalizados.
+      </p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">150+</span>
+          <span class="stat-label">Jugadores</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">8</span>
+          <span class="stat-label">Entrenadores</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">12</span>
+          <span class="stat-label">Años de trayectoria</span>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a href="#inscripcion" class="btn btn-primary">Inscríbete Ahora</a>
+        <a href="#entrenadores" class="btn btn-outline">Conoce al Equipo</a>
+      </div>
+    </div>
+    <div class="hero-graphic">
+      <div class="field-graphic">
+        <div class="field-lines">
+          <div class="center-circle"></div>
+          <div class="center-line"></div>
+          <div class="penalty-box left"></div>
+          <div class="penalty-box right"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ENTRENADORES ===== -->
+  <section id="entrenadores" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nuestro Equipo</span>
+        <h2>Entrenadores <span class="accent">Certificados</span></h2>
+        <p>Profesionales con experiencia nacional e internacional dedicados a tu desarrollo.</p>
+      </div>
+      <div class="coaches-grid">
+
+        <div class="coach-card">
+          <div class="coach-avatar">👨‍🏫</div>
+          <div class="coach-info">
+            <h3>Carlos Mendoza</h3>
+            <span class="coach-role">Director Técnico</span>
+            <p class="coach-spec">Especialista en táctica ofensiva y formación juvenil. Ex jugador profesional de Liga Mayor.</p>
+            <div class="coach-stats">
+              <span class="badge badge-green">⚡ 15 años exp.</span>
+              <span class="badge badge-dark">UEFA B</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="coach-card">
+          <div class="coach-avatar">👨‍🏫</div>
+          <div class="coach-info">
+            <h3>Andrés Villareal</h3>
+            <span class="coach-role">Preparador Físico</span>
+            <p class="coach-spec">Especialista en acondicionamiento físico y prevención de lesiones. Certificado en High Performance.</p>
+            <div class="coach-stats">
+              <span class="badge badge-green">⚡ 10 años exp.</span>
+              <span class="badge badge-dark">NSCA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="coach-card">
+          <div class="coach-avatar">👩‍🏫</div>
+          <div class="coach-info">
+            <h3>Lucía Torres</h3>
+            <span class="coach-role">Entrenadora Sub-12</span>
+            <p class="coach-spec">Metodología de juego en edades formativas, habilidades técnicas y desarrollo psicomotriz.</p>
+            <div class="coach-stats">
+              <span class="badge badge-green">⚡ 8 años exp.</span>
+              <span class="badge badge-dark">AFC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="coach-card">
+          <div class="coach-avatar">👨‍🏫</div>
+          <div class="coach-info">
+            <h3>Roberto Salinas</h3>
+            <span class="coach-role">Entrenador de Porteros</span>
+            <p class="coach-spec">Ex portero profesional. Especialista en técnica de arqueros, reflejos y posicionamiento.</p>
+            <div class="coach-stats">
+              <span class="badge badge-green">⚡ 12 años exp.</span>
+              <span class="badge badge-dark">FMF</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="coach-card">
+          <div class="coach-avatar">👨‍🏫</div>
+          <div class="coach-info">
+            <h3>Miguel Ángel Ruiz</h3>
+            <span class="coach-role">Entrenador Sub-17</span>
+            <p class="coach-spec">Desarrollo táctico avanzado y preparación para ligas competitivas juveniles nacionales.</p>
+            <div class="coach-stats">
+              <span class="badge badge-green">⚡ 9 años exp.</span>
+              <span class="badge badge-dark">UEFA C</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="coach-card">
+          <div class="coach-avatar">👩‍🏫</div>
+          <div class="coach-info">
+            <h3>Sofía Ramírez</h3>
+            <span class="coach-role">Psicóloga Deportiva</span>
+            <p class="coach-spec">Desarrollo mental, manejo del estrés competitivo y motivación para jugadores de todas las edades.</p>
+            <div class="coach-stats">
+              <span class="badge badge-green">⚡ 7 años exp.</span>
+              <span class="badge badge-dark">APA</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSCRIPCIÓN ===== -->
+  <section id="inscripcion" class="section section-dark">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag tag-light">Únete al Equipo</span>
+        <h2>Formulario de <span class="accent">Inscripción</span></h2>
+        <p>Completa los datos y forma parte de nuestra academia.</p>
+      </div>
+      <div class="form-wrapper">
+        <form id="registroForm" class="registro-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre completo *</label>
+              <input type="text" id="nombre" placeholder="Ej: Juan García" required />
+              <span class="form-error" id="errorNombre"></span>
+            </div>
+            <div class="form-group">
+              <label for="edad">Edad *</label>
+              <input type="number" id="edad" placeholder="Ej: 14" min="6" max="30" required />
+              <span class="form-error" id="errorEdad"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="posicion">Posición *</label>
+              <select id="posicion" required>
+                <option value="">— Selecciona posición —</option>
+                <option value="Portero">🧤 Portero</option>
+                <option value="Defensa Central">🛡️ Defensa Central</option>
+                <option value="Lateral Derecho">➡️ Lateral Derecho</option>
+                <option value="Lateral Izquierdo">⬅️ Lateral Izquierdo</option>
+                <option value="Mediocampista Defensivo">⚙️ Mediocampista Defensivo</option>
+                <option value="Mediocampista Ofensivo">🎯 Mediocampista Ofensivo</option>
+                <option value="Extremo Derecho">🏃 Extremo Derecho</option>
+                <option value="Extremo Izquierdo">🏃 Extremo Izquierdo</option>
+                <option value="Delantero Centro">⚽ Delantero Centro</option>
+              </select>
+              <span class="form-error" id="errorPosicion"></span>
+            </div>
+            <div class="form-group">
+              <label for="categoria">Categoría *</label>
+              <select id="categoria" required>
+                <option value="">— Selecciona categoría —</option>
+                <option value="Sub-8 (6-8 años)">Sub-8 (6–8 años)</option>
+                <option value="Sub-10 (9-10 años)">Sub-10 (9–10 años)</option>
+                <option value="Sub-12 (11-12 años)">Sub-12 (11–12 años)</option>
+                <option value="Sub-15 (13-15 años)">Sub-15 (13–15 años)</option>
+                <option value="Sub-17 (16-17 años)">Sub-17 (16–17 años)</option>
+                <option value="Sub-20 (18-20 años)">Sub-20 (18–20 años)</option>
+                <option value="Adultos (21+ años)">Adultos (21+ años)</option>
+              </select>
+              <span class="form-error" id="errorCategoria"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="telefono">Teléfono de contacto *</label>
+              <input type="tel" id="telefono" placeholder="Ej: 555-123-4567" required />
+              <span class="form-error" id="errorTelefono"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electrónico *</label>
+              <input type="email" id="email" placeholder="correo@ejemplo.com" required />
+              <span class="form-error" id="errorEmail"></span>
+            </div>
+          </div>
+          <div class="form-group full-width">
+            <label for="tutor">Nombre del tutor / padre (si es menor de edad)</label>
+            <input type="text" id="tutor" placeholder="Ej: María García (madre)" />
+          </div>
+          <div class="form-group full-width">
+            <label for="notas">Notas adicionales</label>
+            <textarea id="notas" rows="3" placeholder="Experiencia previa, lesiones, disponibilidad de horario…"></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-lg">
+              <span>✅ Registrar Jugador</span>
+            </button>
+            <button type="reset" class="btn btn-outline btn-lg" id="btnLimpiar">Limpiar</button>
+          </div>
+        </form>
+        <div class="form-success" id="formSuccess" style="display:none;">
+          <div class="success-icon">🎉</div>
+          <h3>¡Registro exitoso!</h3>
+          <p>El jugador ha sido inscrito correctamente. Puedes verlo en la sección <strong>Jugadores Inscritos</strong>.</p>
+          <button class="btn btn-primary" id="btnNuevoRegistro">Registrar otro jugador</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENSUALIDADES ===== -->
+  <section id="mensualidades" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Inversión en tu Futuro</span>
+        <h2>Planes y <span class="accent">Mensualidades</span></h2>
+        <p>Precios accesibles con la mejor calidad de formación futbolística.</p>
+      </div>
+      <div class="pricing-grid">
+
+        <div class="pricing-card">
+          <div class="pricing-icon">🌱</div>
+          <h3>Básico</h3>
+          <span class="pricing-category">Sub-8 / Sub-10</span>
+          <div class="pricing-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount">450</span>
+            <span class="price-period">/mes</span>
+          </div>
+          <div class="pricing-inscription">Inscripción: <strong>$300</strong></div>
+          <ul class="pricing-features">
+            <li>✅ 3 sesiones semanales</li>
+            <li>✅ Uniforme incluido</li>
+            <li>✅ Evaluación mensual</li>
+            <li>✅ Acceso a torneos internos</li>
+            <li>❌ Preparación física avanzada</li>
+            <li>❌ Psicología deportiva</li>
+          </ul>
+          <a href="#inscripcion" class="btn btn-outline btn-block">Inscribirme</a>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="pricing-badge">⭐ Más Popular</div>
+          <div class="pricing-icon">⚡</div>
+          <h3>Estándar</h3>
+          <span class="pricing-category">Sub-12 / Sub-15</span>
+          <div class="pricing-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount">650</span>
+            <span class="price-period">/mes</span>
+          </div>
+          <div class="pricing-inscription">Inscripción: <strong>$400</strong></div>
+          <ul class="pricing-features">
+            <li>✅ 4 sesiones semanales</li>
+            <li>✅ Uniforme incluido</li>
+            <li>✅ Evaluación mensual</li>
+            <li>✅ Torneos regionales</li>
+            <li>✅ Preparación física avanzada</li>
+            <li>❌ Psicología deportiva</li>
+          </ul>
+          <a href="#inscripcion" class="btn btn-primary btn-block">Inscribirme</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-icon">🏆</div>
+          <h3>Elite</h3>
+          <span class="pricing-category">Sub-17 / Sub-20 / Adultos</span>
+          <div class="pricing-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount">900</span>
+            <span class="price-period">/mes</span>
+          </div>
+          <div class="pricing-inscription">Inscripción: <strong>$500</strong></div>
+          <ul class="pricing-features">
+            <li>✅ 5 sesiones semanales</li>
+            <li>✅ Kit completo incluido</li>
+            <li>✅ Evaluación quincenal</li>
+            <li>✅ Torneos nacionales</li>
+            <li>✅ Preparación física avanzada</li>
+            <li>✅ Psicología deportiva</li>
+          </ul>
+          <a href="#inscripcion" class="btn btn-outline btn-block">Inscribirme</a>
+        </div>
+
+      </div>
+      <div class="pricing-note">
+        <p>💡 <strong>Descuentos disponibles:</strong> 10% por pago semestral · 15% por pago anual · 5% por hermanos inscritos</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CAMISETAS ===== -->
+  <section id="camisetas" class="section section-dark">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag tag-light">Tienda Oficial</span>
+        <h2>Camisetas <span class="accent">Elite FC</span></h2>
+        <p>Viste los colores de nuestra academia con orgullo.</p>
+      </div>
+      <div class="shirts-grid">
+
+        <div class="shirt-card">
+          <div class="shirt-preview home">
+            <div class="shirt-graphic">
+              <div class="shirt-body">
+                <div class="shirt-collar"></div>
+                <div class="shirt-sleeve left"></div>
+                <div class="shirt-sleeve right"></div>
+                <div class="shirt-number">1</div>
+              </div>
+            </div>
+            <span class="shirt-label-badge">LOCAL</span>
+          </div>
+          <div class="shirt-info">
+            <h3>Camiseta Local</h3>
+            <p class="shirt-desc">Verde con detalles blancos. Diseño oficial de la academia para partidos locales.</p>
+            <div class="shirt-sizes">
+              <span class="size-tag">XS</span>
+              <span class="size-tag">S</span>
+              <span class="size-tag">M</span>
+              <span class="size-tag">L</span>
+              <span class="size-tag">XL</span>
+              <span class="size-tag">XXL</span>
+            </div>
+            <div class="shirt-price-row">
+              <span class="shirt-price">$350</span>
+              <button class="btn btn-primary btn-sm" onclick="addToCart('Camiseta Local', 350)">🛒 Agregar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="shirt-card">
+          <div class="shirt-preview away">
+            <div class="shirt-graphic">
+              <div class="shirt-body away-body">
+                <div class="shirt-collar away-collar"></div>
+                <div class="shirt-sleeve left away-sleeve"></div>
+                <div class="shirt-sleeve right away-sleeve"></div>
+                <div class="shirt-number away-num">1</div>
+              </div>
+            </div>
+            <span class="shirt-label-badge away-badge">VISITANTE</span>
+          </div>
+          <div class="shirt-info">
+            <h3>Camiseta Visitante</h3>
+            <p class="shirt-desc">Blanca con detalles verdes. Elegancia y distinción para los partidos de visita.</p>
+            <div class="shirt-sizes">
+              <span class="size-tag">XS</span>
+              <span class="size-tag">S</span>
+              <span class="size-tag">M</span>
+              <span class="size-tag">L</span>
+              <span class="size-tag">XL</span>
+              <span class="size-tag">XXL</span>
+            </div>
+            <div class="shirt-price-row">
+              <span class="shirt-price">$350</span>
+              <button class="btn btn-primary btn-sm" onclick="addToCart('Camiseta Visitante', 350)">🛒 Agregar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="shirt-card">
+          <div class="shirt-preview third">
+            <div class="shirt-graphic">
+              <div class="shirt-body third-body">
+                <div class="shirt-collar third-collar"></div>
+                <div class="shirt-sleeve left third-sleeve"></div>
+                <div class="shirt-sleeve right third-sleeve"></div>
+                <div class="shirt-number third-num">1</div>
+              </div>
+            </div>
+            <span class="shirt-label-badge third-badge">ESPECIAL</span>
+          </div>
+          <div class="shirt-info">
+            <h3>Edición Especial</h3>
+            <p class="shirt-desc">Negro con degradado verde. Edición limitada para ocasiones especiales y torneos.</p>
+            <div class="shirt-sizes">
+              <span class="size-tag">XS</span>
+              <span class="size-tag">S</span>
+              <span class="size-tag">M</span>
+              <span class="size-tag">L</span>
+              <span class="size-tag">XL</span>
+              <span class="size-tag">XXL</span>
+            </div>
+            <div class="shirt-price-row">
+              <span class="shirt-price">$420</span>
+              <button class="btn btn-primary btn-sm" onclick="addToCart('Edición Especial', 420)">🛒 Agregar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="shirt-card">
+          <div class="shirt-preview keeper">
+            <div class="shirt-graphic">
+              <div class="shirt-body keeper-body">
+                <div class="shirt-collar keeper-collar"></div>
+                <div class="shirt-sleeve left keeper-sleeve"></div>
+                <div class="shirt-sleeve right keeper-sleeve"></div>
+                <div class="shirt-number keeper-num">1</div>
+              </div>
+            </div>
+            <span class="shirt-label-badge keeper-badge">PORTERO</span>
+          </div>
+          <div class="shirt-info">
+            <h3>Camiseta Portero</h3>
+            <p class="shirt-desc">Amarilla con detalles negros. Diseño ergonómico con protección en codos para porteros.</p>
+            <div class="shirt-sizes">
+              <span class="size-tag">XS</span>
+              <span class="size-tag">S</span>
+              <span class="size-tag">M</span>
+              <span class="size-tag">L</span>
+              <span class="size-tag">XL</span>
+              <span class="size-tag">XXL</span>
+            </div>
+            <div class="shirt-price-row">
+              <span class="shirt-price">$380</span>
+              <button class="btn btn-primary btn-sm" onclick="addToCart('Camiseta Portero', 380)">🛒 Agregar</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Mini cart -->
+      <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+          <span>🛒 Carrito</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </div>
+        <div class="cart-items" id="cartItems">
+          <p class="cart-empty">Tu carrito está vacío.</p>
+        </div>
+        <div class="cart-total" id="cartTotal" style="display:none;">
+          <span>Total:</span>
+          <strong id="totalAmount">$0</strong>
+        </div>
+        <button class="btn btn-primary btn-block" id="btnCheckout" style="display:none;" onclick="checkout()">Finalizar Pedido</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== JUGADORES INSCRITOS ===== -->
+  <section id="jugadores" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nuestra Plantilla</span>
+        <h2>Jugadores <span class="accent">Inscritos</span></h2>
+        <p>Estos son los jugadores que ya forman parte de Elite FC.</p>
+      </div>
+
+      <div class="players-toolbar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchPlayers" placeholder="Buscar por nombre o posición…" />
+        </div>
+        <div class="players-count">
+          Total: <strong id="playersCount">0</strong> jugadores
+        </div>
+      </div>
+
+      <div class="players-grid" id="playersGrid">
+        <div class="empty-state" id="emptyState">
+          <div class="empty-icon">⚽</div>
+          <h3>No hay jugadores inscritos</h3>
+          <p>Ve a la sección de <a href="#inscripcion">Inscripción</a> para registrar el primer jugador.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="ball-icon">⚽</span>
+          <span class="brand-name">Elite<strong>FC</strong></span>
+          <p>Formando campeones desde 2012. Disciplina, pasión y excelencia en cada entrenamiento.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#entrenadores">Entrenadores</a></li>
+            <li><a href="#inscripcion">Inscripción</a></li>
+            <li><a href="#mensualidades">Mensualidades</a></li>
+            <li><a href="#camisetas">Camisetas</a></li>
+            <li><a href="#jugadores">Jugadores</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contacto</h4>
+          <p>📍 Estadio Municipal, Cancha 3</p>
+          <p>📞 +1 555-ELITE-FC</p>
+          <p>✉️ info@elitefc.com</p>
+          <p>🕐 Lun–Vie: 7:00 – 20:00</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Elite FC Academia de Fútbol. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
